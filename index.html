@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AR/VR Interface Demo</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle, #0f172a, #000);
+  color: white;
+  overflow: hidden;
+}
+
+/* VR SPACE */
+.space {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  perspective: 1000px;
+}
+
+/* FLOATING CARDS */
+.card {
+  width: 200px;
+  padding: 15px;
+  margin: 10px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  text-align: center;
+  transform: rotateY(20deg);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: rotateY(0deg) scale(1.1);
+  background: rgba(255,255,255,0.2);
+}
+
+/* HEADER */
+h2 {
+  position: absolute;
+  top: 20px;
+  text-align: center;
+  width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<h2>AR/VR Virtual Learning Room 🥽</h2>
+
+<div class="space">
+
+  <div class="card" onclick="openLesson('Math')">📘 Math Board</div>
+  <div class="card" onclick="openLesson('Science')">🔬 Science Lab</div>
+  <div class="card" onclick="openLesson('AI')">🤖 AI Module</div>
+
+</div>
+
+<script>
+function openLesson(subject) {
+  alert("Entering " + subject + " VR Space 🚀");
+}
+</script>
+
+</body>
+</html>
